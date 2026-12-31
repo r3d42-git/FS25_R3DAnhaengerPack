@@ -39,9 +39,9 @@ Im Gespann kannst du den vorderen Anhänger seitlich entladen. Zum Heckkippen st
 
 ## Mitwirkende und Lizenz
 
-Modelle, Aufbau, Bilder, Skripte und Abstimmung von **R3D**. Reifen, Shader und Vorlagen werden im Spiel über Referenzen auf das LS25-Grundspiel von GIANTS Software aufgelöst. Kostenloser, inoffizieller Mod für Farming Simulator 25. [Nutzungsbedingungen von GIANTS Software](https://www.farming-simulator.com/termsAndConditions.php?country=de&lang=de)
+Modelle, Aufbau, Bilder, Skripte und Abstimmung von **R3D42**. Reifen, Shader und Vorlagen werden im Spiel über Referenzen auf das LS25-Grundspiel von GIANTS Software aufgelöst. Kostenloser, inoffizieller Mod für Farming Simulator 25. [Nutzungsbedingungen von GIANTS Software](https://www.farming-simulator.com/termsAndConditions.php?country=de&lang=de)
 
-Der eigene Quellcode von R3D einschließlich Lua, Python-Modellquellen, Build-Skript und Tests steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Er wird ohne Gewähr bereitgestellt. Für referenzierte GIANTS-Inhalte gelten die Bedingungen von GIANTS Software.
+Der eigene Quellcode von R3D42 einschließlich Lua, Python-Modellquellen, Build-Skript und Tests steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Er wird ohne Gewähr bereitgestellt. Für referenzierte GIANTS-Inhalte gelten die Bedingungen von GIANTS Software.
 
 ## Für Entwickler
 

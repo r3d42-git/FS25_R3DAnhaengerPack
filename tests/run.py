@@ -29,6 +29,7 @@ def run():
                 assert data.startswith(b'DDS '), name
 
         desc = ET.fromstring(archive.read('modDesc.xml'))
+        assert desc.findtext('author') == 'R3D42'
         assert desc.findtext('version') == '1.0.0.0'
         assert desc.find('multiplayer').get('supported') == 'false'
         assert desc.find('dependencies') is None
