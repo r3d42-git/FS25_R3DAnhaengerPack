@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<modDesc descVersion="105">
+  <author>R3D</author>
+  <version>1.0.0.0</version>
+  <title>
+    <de>R3D Anhänger-Pack</de>
+    <en>R3D Trailer Pack</en>
+  </title>
+  <description>
+    <de>Dreiseitenkipper mit Heckzugmaul und optionaler Bordwanderhöhung um 50 cm. Tandem TK 15 und Drehschemel DK 15 mit 15.000 oder 20.000 l. Tridem TK 20 und Drehschemel DK 20 mit 20.000 oder 26.500 l. Einzelspieler.</de>
+    <en>Three-way tippers with rear pin hitches and optional 50 cm side extensions. TK 15 tandem and DK 15 turntable with 15,000 or 20,000 l. Tridem TK 20 and turntable DK 20 with 20,000 or 26,500 l. Single player.</en>
+  </description>
+  <iconFilename>icon.dds</iconFilename>
+  <multiplayer supported="false" />
+  <l10n>
+    <text name="r3dWalls">
+      <de>Bordwanderhöhung</de>
+      <en>Side extensions</en>
+    </text>
+    <text name="r3dStandard">
+      <de>Standard · 15.000 l</de>
+      <en>Standard · 15,000 l</en>
+    </text>
+    <text name="r3dHigh">
+      <de>Aufsatz 50 cm · 20.000 l</de>
+      <en>50 cm extensions · 20,000 l</en>
+    </text>
+    <text name="r3dFrame">
+      <de>Rahmen</de>
+      <en>Chassis</en>
+    </text>
+    <text name="r3dPanels">
+      <de>Bordwände</de>
+      <en>Sideboards</en>
+    </text>
+    <text name="r3dTruckBlack">
+      <de>R3D-Rahmenschwarz</de>
+      <en>R3D chassis black</en>
+    </text>
+    <text name="r3dStandardDK20">
+      <de>Standard · 20.000 l</de>
+      <en>Standard · 20,000 l</en>
+    </text>
+    <text name="r3dStandardTK20">
+      <de>Standard · 20.000 l</de>
+      <en>Standard · 20,000 l</en>
+    </text>
+    <text name="r3dHighDK20">
+      <de>Aufsatz 50 cm · 26.500 l</de>
+      <en>50 cm extensions · 26,500 l</en>
+    </text>
+    <text name="r3dHighTK20">
+      <de>Aufsatz 50 cm · 26.500 l</de>
+      <en>50 cm extensions · 26,500 l</en>
+    </text>
+  </l10n>
+  <specializations>
+    <specialization name="r3dSideHold" className="R3DSideHold" filename="R3DSideHold.lua" />
+  </specializations>
+  <vehicleTypes>
+    <type name="r3dTK15" parent="trailer" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+      <specialization name="r3dSideHold" />
+    </type>
+    <type name="r3dDK15" parent="trailer" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+      <specialization name="r3dSideHold" />
+    </type>
+    <type name="r3dDK20" parent="trailer" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+      <specialization name="r3dSideHold" />
+    </type>
+    <type name="r3dTK20" parent="trailer" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+      <specialization name="r3dSideHold" />
+    </type>
+  </vehicleTypes>
+  <storeItems>
+    <storeItem xmlFilename="r3dTK15.xml" />
+    <storeItem xmlFilename="r3dDK15.xml" />
+    <storeItem xmlFilename="r3dDK20.xml" />
+    <storeItem xmlFilename="r3dTK20.xml" />
+  </storeItems>
+</modDesc>
