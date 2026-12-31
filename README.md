@@ -2,7 +2,7 @@
 
 **Vier Dreiseitenkipper für Farming Simulator 25 · V1.0.0.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAnhaengerPack/releases/download/v1.0.0/FS25_R3DAnhaengerPack.zip) · [Bebildertes Handbuch](docs/R3D-Anhaenger-Pack.pdf) · [Release V1](https://github.com/r3d42-git/FS25_R3DAnhaengerPack/releases/tag/v1.0.0)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAnhaengerPack/releases/download/v1.0.0/FS25_R3DAnhaengerPack.zip) · [Bebildertes Handbuch](docs/R3D-Anhaenger-Pack.pdf) · [Release V1](https://github.com/r3d42-git/FS25_R3DAnhaengerPack/releases/tag/v1.0.0) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
 
 ![Die vier Dreiseitenkipper des R3D Anhänger-Packs](docs/images/AnhaengerPack.png)
 
