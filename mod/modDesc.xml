@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <modDesc descVersion="105">
   <author>R3D42</author>
-  <version>1.0.0.0</version>
+  <version>1.0.1.0</version>
   <title>
     <de>R3D Anhänger-Pack</de>
     <en>R3D Trailer Pack</en>
   </title>
   <description>
-    <de>Dreiseitenkipper mit Heckzugmaul und optionaler Bordwanderhöhung um 50 cm. Tandem TK 15 und Drehschemel DK 15 mit 15.000 oder 20.000 l. Tridem TK 20 und Drehschemel DK 20 mit 20.000 oder 26.500 l. Einzelspieler.</de>
-    <en>Three-way tippers with rear pin hitches and optional 50 cm side extensions. TK 15 tandem and DK 15 turntable with 15,000 or 20,000 l. Tridem TK 20 and turntable DK 20 with 20,000 or 26,500 l. Single player.</en>
+    <de>Dreiseitenkipper mit Heckzugmaul und optionaler Bordwanderhöhung um 50 cm. Tandem TK 15 und Drehschemel DK 15 mit 15.000 oder 20.000 l. Tridem TK 20 und Drehschemel DK 20 mit 20.000 oder 26.500 l. Einzelspieler. DK 15 und DK 20 können nach Motor-Aus vereinzelt im Stand wandern. In den letzten Standproben trat das starke Wandern nicht erneut auf. Falls es wieder auftritt, freuen wir uns über Hinweise zur Gespannkombination und zum Abstellort im GitHub-Repo.</de>
+    <en>Three-way tippers with rear pin hitches and optional 50 cm side extensions. TK 15 tandem and DK 15 turntable with 15,000 or 20,000 l. Tridem TK 20 and turntable DK 20 with 20,000 or 26,500 l. Single player. The DK 15 and DK 20 may occasionally creep after engine shutdown. We did not reproduce the pronounced movement in our latest tests. If it returns, please report the vehicle combination and parking location in the GitHub repository.</en>
   </description>
   <iconFilename>icon.dds</iconFilename>
   <multiplayer supported="false" />
@@ -77,4 +77,7 @@
     <storeItem xmlFilename="r3dDK20.xml" />
     <storeItem xmlFilename="r3dTK20.xml" />
   </storeItems>
+  <extraSourceFiles>
+    <sourceFile filename="R3DStandProbe.lua" />
+  </extraSourceFiles>
 </modDesc>

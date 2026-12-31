@@ -30,7 +30,7 @@ def run():
 
         desc = ET.fromstring(archive.read('modDesc.xml'))
         assert desc.findtext('author') == 'R3D42'
-        assert desc.findtext('version') == '1.0.0.0'
+        assert desc.findtext('version') == '1.0.1.0'
         assert desc.find('multiplayer').get('supported') == 'false'
         assert desc.find('dependencies') is None
         assert desc.findtext('iconFilename') in names
@@ -41,6 +41,10 @@ def run():
         script = Path(work) / 'R3DSideHold.lua'
         assert specialization.get('filename') == script.name
         script.write_bytes(archive.read(script.name))
+        probe = Path(work) / 'R3DStandProbe.lua'
+        assert [node.get('filename') for node in desc.findall('extraSourceFiles/sourceFile')] == [probe.name]
+        probe.write_bytes(archive.read(probe.name))
+        subprocess.run(['lua', ROOT/'tests/check_stand_probe.lua', probe], check=True)
 
         for model, (axles, capacity, price) in TRAILERS.items():
             vehicle = ET.fromstring(archive.read(model + '.xml'))
