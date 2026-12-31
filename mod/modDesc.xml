@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <modDesc descVersion="105">
   <author>R3D42</author>
-  <version>1.0.1.0</version>
+  <version>1.1.0.0</version>
   <title>
     <de>R3D Anhänger-Pack</de>
     <en>R3D Trailer Pack</en>
@@ -71,6 +71,9 @@
       <specialization name="r3dSideHold" />
     </type>
   </vehicleTypes>
+  <brands>
+    <brand name="TRIORD" title="TRIORD" image="brand_triord.dds" />
+  </brands>
   <storeItems>
     <storeItem xmlFilename="r3dTK15.xml" />
     <storeItem xmlFilename="r3dDK15.xml" />
