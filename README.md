@@ -1,8 +1,8 @@
 # TRIORD R3D Anhänger-Pack
 
-**Vier Dreiseitenkipper für Farming Simulator 25 · V1.1.0.0 · PC und Mac · Einzelspieler**
+**Vier Dreiseitenkipper für Farming Simulator 25 · V1.1.1.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAnhaengerPack/releases/download/v1.1.0/FS25_R3DAnhaengerPack.zip) · [Bebildertes Handbuch](docs/R3D-Anhaenger-Pack.pdf) · [Release v1.1.0](https://github.com/r3d42-git/FS25_R3DAnhaengerPack/releases/tag/v1.1.0) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DAnhaengerPack/releases/download/v1.1.1/FS25_R3DAnhaengerPack.zip) · [Bebildertes Handbuch](docs/R3D-Anhaenger-Pack.pdf) · [Release v1.1.1](https://github.com/r3d42-git/FS25_R3DAnhaengerPack/releases/tag/v1.1.1) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
 
 ![R3D DK 20 mit TRIORD-Schild an der unteren Bordwand](docs/images/TRIORD.png)
 
@@ -12,7 +12,9 @@ Mit dem kurzen TK 15 oder DK 15 lässt sich auf engen Höfen rangieren. TK 20 un
 
 ## Installation
 
-1. Lade [FS25_R3DAnhaengerPack.zip](https://github.com/r3d42-git/FS25_R3DAnhaengerPack/releases/download/v1.1.0/FS25_R3DAnhaengerPack.zip) aus dem Release herunter. Die von GitHub erzeugten Archive „Source code“ sind für Entwickler gedacht.
+Unter **Installiert** findest du jetzt Preise und Ladevolumen aller vier Anhänger sowie Hinweise zum Abstellen.
+
+1. Lade [FS25_R3DAnhaengerPack.zip](https://github.com/r3d42-git/FS25_R3DAnhaengerPack/releases/download/v1.1.1/FS25_R3DAnhaengerPack.zip) aus dem Release herunter. Die von GitHub erzeugten Archive „Source code“ sind für Entwickler gedacht.
 2. Beende LS25 und lege die ZIP ungeöffnet in den Ordner `mods` deines LS25-Profils. Ersetze eine frühere Version unter demselben Dateinamen.
 3. Aktiviere **R3D Anhänger-Pack** bei der Spielstandauswahl. Die vier Modelle stehen im Shop unter **Anhänger**.
 
